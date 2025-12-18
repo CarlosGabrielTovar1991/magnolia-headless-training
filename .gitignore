@@ -1,0 +1,27 @@
+# --- Magnolia Specific ---
+repositories/
+logs/
+cache/
+tmp/
+temp/
+magnolia-db/
+.magnolia/
+
+# --- Build tools ---
+target/
+*.war
+*.ear
+*.zip
+
+# --- IDEs ---
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+.DS_Store
+
+# --- Frontend (if using Light Dev) ---
+node_modules/
+npm-debug.log*

@@ -1,0 +1,21 @@
+$type: jcrDeliveryEndpoint_v2
+workspace: events
+personalized: true
+bypassWorkspaceAcls: true
+nodeTypes:
+  - event
+childNodeTypes:
+  - mgnl:content
+  - mgnl:contentNode
+depth: 4
+references:
+  - name: imageLinkReference
+    propertyName: imageLink
+    referenceResolver:
+      $type: assetReferenceResolver
+      expand: true
+      includeDownloadLink: true
+      includeAssetMetadata: true
+      assetRenditions:
+        - original
+        - 480

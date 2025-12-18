@@ -1,0 +1,7 @@
+label: ageForm
+form:
+  properties:
+    text:
+      label: ageForm Text
+      $type: textField
+      i18n: true

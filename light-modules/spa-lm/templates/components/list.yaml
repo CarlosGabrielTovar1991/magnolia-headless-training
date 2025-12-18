@@ -1,0 +1,8 @@
+title: List
+dialog: spa-lm:components/list
+areas:
+  items:
+    title: List Items Area
+    availableComponents:
+      Item:
+        id: spa-lm:components/listItem

@@ -1,0 +1,22 @@
+
+$type: headerTrait
+ruleField:
+  $type: comboBoxField
+  name: value
+  label: Age (Minimal headless demo)
+  datasource: &datasource
+    $type: optionListDatasource
+    options:
+      - name: child
+        value: child
+        label: Child
+      - name: adult
+        value: adult
+        label: Adult
+      - name: senior
+        value: senior
+        label: Senior
+valueField:
+  $type: comboBoxField
+  label: Age
+  datasource: *datasource

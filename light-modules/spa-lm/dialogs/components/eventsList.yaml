@@ -1,0 +1,7 @@
+label: eventsList
+form:
+  properties:
+    text:
+      label: eventsList Text
+      $type: textField
+      i18n: true

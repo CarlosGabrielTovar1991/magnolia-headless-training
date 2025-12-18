@@ -1,0 +1,84 @@
+datasource:
+  workspace: events
+  autoCreate: true
+
+model:
+  nodeType: event
+  properties:
+  - name: location
+    type: String
+  - name: description
+    type: richText
+    required: true
+    i18n: true
+  - name: ageGroups
+    multiple: true
+    options:
+      - name: child
+        value: child
+        label: Child
+      - name: adult
+        value: adult
+        label: Adult
+      - name: senior
+        value: senior
+        label: Senior
+  - name: eventType
+    options:
+      - name: workEvent
+        value: workEvent
+        label: Work Event
+      - name: holiday
+        value: holiday
+        label: Holiday
+      - name: familyEvent
+        value: familyEvent
+        label: Family Event
+      - name: other
+        value: other
+  - name: date
+    type: Date
+    required: true
+  - name: imageLink
+    type: asset
+    required: true
+  - name: contacts
+    type: contactData
+    multiple: true
+  - name: addresses
+    type: addressData
+    multiple: true
+
+
+
+  subModels:
+  - name: contactData
+    nodeType: eventContact
+    properties:
+    - name: firstName
+      type: String
+    - name: familyName
+      type: String
+      required: true
+    - name: email
+      type: string
+      required: true
+    - name: mobileNumber
+      type: String
+      required: true
+    - name: phoneNumber
+      type: String
+  - name: addressData
+    nodeType: eventAddress
+    properties:
+    - name: street
+      type: String
+      required: true
+    - name: city
+      type: String
+      required: true
+    - name: postalCode
+      type: String
+      required: true
+    - name: country
+      type: String

@@ -1,0 +1,5 @@
+!inherit:home
+mappings: !override
+domains: !override
+theme:
+  name: base

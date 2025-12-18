@@ -1,0 +1,176 @@
+[JumpstartPlugin@1.1.5] 2025-10-20T16:26:21.952+02:00 info: The project will be created in the current working directory
+[JumpstartPlugin@1.1.5] 2025-10-20T16:26:21.952+02:00 info: Starting download from: https://bitbucket.org/magnolia-cms/react-starter/get/main.zip
+[JumpstartPlugin@1.1.5] 2025-10-20T16:26:21.952+02:00 info: Starting download from: https://bitbucket.org/magnolia-cms/common-lm/get/main.zip
+[JumpstartPlugin@1.1.5] 2025-10-20T16:26:21.952+02:00 info: Starting download from: https://bitbucket.org/magnolia-cms/dx-core-lm/get/6.3.zip
+[JumpstartPlugin@1.1.5] 2025-10-20T16:26:21.952+02:00 info: Retrieving download URL from: https://nexus.magnolia-cms.com/service/rest/v1/search/assets?sort=version&repository=public&maven.groupId=info.magnolia.tomcat.barebone&maven.artifactId=magnolia-tomcat-barebone&maven.extension=zip
+[JumpstartPlugin@1.1.5] 2025-10-20T16:26:21.952+02:00 info: Enter the credentials for "https://nexus.magnolia-cms.com/service/rest/v1/search/assets?sort=version&repository=enterprise&maven.groupId=info.magnolia.dx&maven.artifactId=magnolia-dx-core-webapp&maven.extension=war"
+[JumpstartPlugin@1.1.5] 2025-10-20T16:26:21.952+02:00 warn: To download from Nexus, please use your "user token name code" as the username and your "user token pass code" as the password, instead of your SSO login credentials
+For more details, visit: https://docs.magnolia-cms.com/magnolia-cli/getting-started/jumpstarting/#_nexus_token_credentials
+[JumpstartPlugin@1.1.5] 2025-10-20T16:26:21.952+02:00 info: Starting download from: https://nexus.magnolia-cms.com/repository/public/info/magnolia/tomcat/barebone/magnolia-tomcat-barebone/1.2.40/magnolia-tomcat-barebone-1.2.40.zip
+[JumpstartPlugin@1.1.5] 2025-10-20T16:26:21.952+02:00 info: Retrieving download URL from: https://nexus.magnolia-cms.com/service/rest/v1/search/assets?sort=version&repository=enterprise&maven.groupId=info.magnolia.dx&maven.artifactId=magnolia-dx-core-webapp&maven.extension=war
+[JumpstartPlugin@1.1.5] 2025-10-20T16:26:21.952+02:00 info: Starting download from: https://nexus.magnolia-cms.com/repository/enterprise/info/magnolia/dx/magnolia-dx-core-webapp/6.3.17/magnolia-dx-core-webapp-6.3.17.war
+[JumpstartPlugin@1.1.5] 2025-10-20T16:26:21.952+02:00 info: Created "microprofile-config.properties" at: /home/carlos/Workspace/Learning/magnolia-training/headless-project/.magnolia/apache-tomcat/webapps/magnoliaAuthor/WEB-INF/config/default/microprofile-config.properties
+[JumpstartPlugin@1.1.5] 2025-10-20T16:26:21.952+02:00 info: Starting download from: https://bitbucket.org/magnolia-cms/demo-content/get/dx-core.zip
+[JumpstartPlugin@1.1.5] 2025-10-20T16:26:21.952+02:00 info: [32m[1m✅ Found existing "light-modules" directory at: "/home/carlos/Workspace/Learning/magnolia-training/headless-project/light-modules"[22m[39m
+[JumpstartPlugin@1.1.5] 2025-10-20T16:26:21.952+02:00 warn: File "/home/carlos/Workspace/Learning/magnolia-training/headless-project/.magnolia/apache-tomcat/webapps/ROOT/WEB-INF/config/default/magnolia.properties" not found; skipping configuration
+[JumpstartPlugin@1.1.5] 2025-10-20T16:26:21.952+02:00 info: Set "magnolia.resources.dir" to: "${magnolia.home}/../../../../light-modules" in "/home/carlos/Workspace/Learning/magnolia-training/headless-project/.magnolia/apache-tomcat/webapps/magnoliaAuthor/WEB-INF/config/default/magnolia.properties"
+[JumpstartPlugin@1.1.5] 2025-10-20T16:26:21.952+02:00 info: Set "magnolia.update.auto" to: "true" in "/home/carlos/Workspace/Learning/magnolia-training/headless-project/.magnolia/apache-tomcat/webapps/magnoliaAuthor/WEB-INF/config/default/magnolia.properties"
+[JumpstartPlugin@1.1.5] 2025-10-20T16:26:21.952+02:00 info: Set "magnolia.develop" to: "true" in "/home/carlos/Workspace/Learning/magnolia-training/headless-project/.magnolia/apache-tomcat/webapps/magnoliaAuthor/WEB-INF/config/default/magnolia.properties"
+[JumpstartPlugin@1.1.5] 2025-10-20T16:26:21.952+02:00 info: Set "magnolia.graphql.introspection.enabled" to: "true" in "/home/carlos/Workspace/Learning/magnolia-training/headless-project/.magnolia/apache-tomcat/webapps/magnoliaAuthor/WEB-INF/config/default/magnolia.properties"
+[JumpstartPlugin@1.1.5] 2025-10-20T16:26:21.952+02:00 info: Set "magnolia.personalization.rest.allowVariants" to: "true" in "/home/carlos/Workspace/Learning/magnolia-training/headless-project/.magnolia/apache-tomcat/webapps/magnoliaAuthor/WEB-INF/config/default/magnolia.properties"
+[JumpstartPlugin@1.1.5] 2025-10-20T16:26:21.952+02:00 warn: File "/home/carlos/Workspace/Learning/magnolia-training/headless-project/.magnolia/apache-tomcat/webapps/magnoliaPublic/WEB-INF/config/default/magnolia.properties" not found; skipping configuration
+[JumpstartPlugin@1.1.5] 2025-10-20T16:26:21.952+02:00 info: Added "mgnl" script to package.json
+[AddPlugin@5.2.0] 2025-10-20T16:28:51.539+02:00 info: Installing @magnolia/cli-start-plugin...
+[AddPlugin@5.2.0] 2025-10-20T16:28:51.539+02:00 info: Package @magnolia/cli-start-plugin is installed.
+[AddPlugin@5.2.0] 2025-10-20T16:28:51.539+02:00 info: Modifying mgnl.config.js...
+[AddPlugin@5.2.0] 2025-10-20T16:28:51.539+02:00 info: Added new plugin: "StartPlugin" to mgnl.config.js.
+[AddPlugin@5.2.0] 2025-10-20T16:28:51.539+02:00 info: Run `npm run mgnl` to see the list of registered commands.
+[AddPlugin@5.2.0] 2025-10-20T16:28:55.522+02:00 info: Installing @magnolia/cli-create-light-module-plugin...
+[AddPlugin@5.2.0] 2025-10-20T16:28:55.522+02:00 info: Package @magnolia/cli-create-light-module-plugin is installed.
+[AddPlugin@5.2.0] 2025-10-20T16:28:55.522+02:00 info: Modifying mgnl.config.js...
+[AddPlugin@5.2.0] 2025-10-20T16:28:55.522+02:00 info: Added new plugin: "CreateLightModulePlugin" to mgnl.config.js.
+[AddPlugin@5.2.0] 2025-10-20T16:28:55.522+02:00 info: Run `npm run mgnl` to see the list of registered commands.
+[AddPlugin@5.2.0] 2025-10-20T16:28:59.359+02:00 info: Installing @magnolia/cli-create-app-plugin...
+[AddPlugin@5.2.0] 2025-10-20T16:28:59.359+02:00 info: Package @magnolia/cli-create-app-plugin is installed.
+[AddPlugin@5.2.0] 2025-10-20T16:28:59.359+02:00 info: Modifying mgnl.config.js...
+[AddPlugin@5.2.0] 2025-10-20T16:28:59.359+02:00 info: Added new plugin: "CreateAppPlugin" to mgnl.config.js.
+[AddPlugin@5.2.0] 2025-10-20T16:28:59.359+02:00 info: Run `npm run mgnl` to see the list of registered commands.
+[AddPlugin@5.2.0] 2025-10-20T16:29:04.861+02:00 info: Installing @magnolia/cli-create-content-type-plugin...
+[AddPlugin@5.2.0] 2025-10-20T16:29:04.861+02:00 info: Package @magnolia/cli-create-content-type-plugin is installed.
+[AddPlugin@5.2.0] 2025-10-20T16:29:04.861+02:00 info: Modifying mgnl.config.js...
+[AddPlugin@5.2.0] 2025-10-20T16:29:04.861+02:00 info: Added new plugin: "CreateContentTypePlugin" to mgnl.config.js.
+[AddPlugin@5.2.0] 2025-10-20T16:29:04.861+02:00 info: Run `npm run mgnl` to see the list of registered commands.
+[AddPlugin@5.2.0] 2025-10-20T16:29:08.630+02:00 info: Installing @magnolia/cli-create-virtual-uri-plugin...
+[AddPlugin@5.2.0] 2025-10-20T16:29:08.630+02:00 info: Package @magnolia/cli-create-virtual-uri-plugin is installed.
+[AddPlugin@5.2.0] 2025-10-20T16:29:08.630+02:00 info: Modifying mgnl.config.js...
+[AddPlugin@5.2.0] 2025-10-20T16:29:08.630+02:00 info: Added new plugin: "CreateVirtualUriPlugin" to mgnl.config.js.
+[AddPlugin@5.2.0] 2025-10-20T16:29:08.630+02:00 info: Run `npm run mgnl` to see the list of registered commands.
+[AddPlugin@5.2.0] 2025-10-20T16:29:12.445+02:00 info: Installing @magnolia/cli-create-component-plugin...
+[AddPlugin@5.2.0] 2025-10-20T16:29:12.445+02:00 info: Package @magnolia/cli-create-component-plugin is installed.
+[AddPlugin@5.2.0] 2025-10-20T16:29:12.445+02:00 info: Modifying mgnl.config.js...
+[AddPlugin@5.2.0] 2025-10-20T16:29:12.445+02:00 info: Added new plugin: "CreateComponentPlugin" to mgnl.config.js.
+[AddPlugin@5.2.0] 2025-10-20T16:29:12.445+02:00 info: Run `npm run mgnl` to see the list of registered commands.
+[AddPlugin@5.2.0] 2025-10-20T16:29:20.764+02:00 info: Installing @magnolia/cli-create-page-plugin...
+[AddPlugin@5.2.0] 2025-10-20T16:29:20.764+02:00 info: Package @magnolia/cli-create-page-plugin is installed.
+[AddPlugin@5.2.0] 2025-10-20T16:29:20.764+02:00 info: Modifying mgnl.config.js...
+[AddPlugin@5.2.0] 2025-10-20T16:29:20.764+02:00 info: Added new plugin: "CreatePagePlugin" to mgnl.config.js.
+[AddPlugin@5.2.0] 2025-10-20T16:29:20.764+02:00 info: Run `npm run mgnl` to see the list of registered commands.
+[JumpstartPlugin@1.1.5] 2025-10-20T16:26:21.952+02:00 info: Project successfully downloaded
+[JumpstartPlugin@1.1.5] 2025-10-20T16:26:21.952+02:00 info: Run "npm run mgnl" to see the list of registered commands
+[JumpstartPlugin@1.1.5] 2025-10-20T16:26:21.952+02:00 info: Start the project using: "npm run mgnl -- start"
+[JumpstartPlugin@1.1.5] 2025-10-20T16:26:21.952+02:00 info: If the "StartPlugin" is not available, install it using: "npm run mgnl -- add-plugin @magnolia/cli-start-plugin"
+[JumpstartPlugin@1.1.5] 2025-10-20T16:26:21.952+02:00 info: For additional plugins and features, refer to the Magnolia CLI documentation: https://docs.magnolia-cms.com/magnolia-cli
+[@magnolia/cli@5.2.0] 2025-10-20T16:42:04.628+02:00 warn: Couldn't send analytics.
+[StartPlugin@1.0.4] 2025-10-20T16:42:04.756+02:00 info: Using light modules path "/home/carlos/Workspace/Learning/magnolia-training/headless-project/light-modules" set by global argument in mgnl.config.js
+[StartPlugin@1.0.4] 2025-10-20T16:42:04.756+02:00 info: Using tomcat path "/home/carlos/Workspace/Learning/magnolia-training/headless-project/.magnolia/apache-tomcat" set by plugin argument in mgnl.config.js
+[@magnolia/cli@5.2.0] 2025-10-20T17:24:36.300+02:00 warn: Couldn't send analytics.
+[StartPlugin@1.0.4] 2025-10-20T17:24:36.426+02:00 info: Using light modules path "/home/carlos/Workspace/Learning/magnolia-training/headless-project/light-modules" set by global argument in mgnl.config.js
+[StartPlugin@1.0.4] 2025-10-20T17:24:36.426+02:00 info: Using tomcat path "/home/carlos/Workspace/Learning/magnolia-training/headless-project/.magnolia/apache-tomcat" set by plugin argument in mgnl.config.js
+[@magnolia/cli@5.2.0] 2025-10-20T17:33:19.234+02:00 warn: Couldn't send analytics.
+[StartPlugin@1.0.4] 2025-10-20T17:33:19.348+02:00 info: Using light modules path "/home/carlos/Workspace/Learning/magnolia-training/headless-project/light-modules" set by global argument in mgnl.config.js
+[StartPlugin@1.0.4] 2025-10-20T17:33:19.348+02:00 info: Using tomcat path "/home/carlos/Workspace/Learning/magnolia-training/headless-project/.magnolia/apache-tomcat" set by plugin argument in mgnl.config.js
+[@magnolia/cli@5.2.0] 2025-10-20T17:35:51.652+02:00 warn: Couldn't send analytics.
+[StartPlugin@1.0.4] 2025-10-20T17:35:51.764+02:00 info: Using light modules path "/home/carlos/Workspace/Learning/magnolia-training/headless-project/light-modules" set by global argument in mgnl.config.js
+[StartPlugin@1.0.4] 2025-10-20T17:35:51.764+02:00 info: Using tomcat path "/home/carlos/Workspace/Learning/magnolia-training/headless-project/.magnolia/apache-tomcat" set by plugin argument in mgnl.config.js
+[@magnolia/cli@5.2.0] 2025-10-20T17:50:47.817+02:00 warn: Couldn't send analytics.
+[StartPlugin@1.0.4] 2025-10-20T17:50:47.932+02:00 info: Using light modules path "/home/carlos/Workspace/Learning/magnolia-training/headless-project/light-modules" set by global argument in mgnl.config.js
+[StartPlugin@1.0.4] 2025-10-20T17:50:47.932+02:00 info: Using tomcat path "/home/carlos/Workspace/Learning/magnolia-training/headless-project/.magnolia/apache-tomcat" set by plugin argument in mgnl.config.js
+[StartPlugin@1.0.4] 2025-10-20T17:50:47.932+02:00 info: Starting Magnolia located at: /home/carlos/Workspace/Learning/magnolia-training/headless-project/.magnolia/apache-tomcat
+[StartPlugin@1.0.4] 2025-10-20T17:50:47.932+02:00 info: Press CTRL+C to terminate the process
+[StartPlugin@1.0.4] 2025-10-20T17:50:47.932+02:00 info: Displaying log activity from: /home/carlos/Workspace/Learning/magnolia-training/headless-project/.magnolia/apache-tomcat/logs/catalina.out
+[@magnolia/cli@5.2.0] 2025-10-21T09:06:49.612+02:00 warn: Couldn't send analytics.
+[StartPlugin@1.0.4] 2025-10-21T09:06:49.802+02:00 info: Using light modules path "/home/carlos/Workspace/Learning/magnolia-training/headless-project/light-modules" set by global argument in mgnl.config.js
+[StartPlugin@1.0.4] 2025-10-21T09:06:49.802+02:00 info: Using tomcat path "/home/carlos/Workspace/Learning/magnolia-training/headless-project/.magnolia/apache-tomcat" set by plugin argument in mgnl.config.js
+[@magnolia/cli@5.2.0] 2025-10-21T09:07:24.607+02:00 warn: Couldn't send analytics.
+[StartPlugin@1.0.4] 2025-10-21T09:07:24.727+02:00 info: Using light modules path "/home/carlos/Workspace/Learning/magnolia-training/headless-project/light-modules" set by global argument in mgnl.config.js
+[StartPlugin@1.0.4] 2025-10-21T09:07:24.727+02:00 info: Using tomcat path "/home/carlos/Workspace/Learning/magnolia-training/headless-project/.magnolia/apache-tomcat" set by plugin argument in mgnl.config.js
+[StartPlugin@1.0.4] 2025-10-21T09:07:24.727+02:00 info: Starting Magnolia located at: /home/carlos/Workspace/Learning/magnolia-training/headless-project/.magnolia/apache-tomcat
+[StartPlugin@1.0.4] 2025-10-21T09:07:24.727+02:00 info: Press CTRL+C to terminate the process
+[StartPlugin@1.0.4] 2025-10-21T09:07:24.727+02:00 info: Displaying log activity from: /home/carlos/Workspace/Learning/magnolia-training/headless-project/.magnolia/apache-tomcat/logs/catalina.out
+[@magnolia/cli@5.2.0] 2025-10-21T09:09:47.623+02:00 warn: Couldn't send analytics.
+[StartPlugin@1.0.4] 2025-10-21T09:09:47.743+02:00 info: Using light modules path "/home/carlos/Workspace/Learning/magnolia-training/headless-project/light-modules" set by global argument in mgnl.config.js
+[StartPlugin@1.0.4] 2025-10-21T09:09:47.743+02:00 info: Using tomcat path "/home/carlos/Workspace/Learning/magnolia-training/headless-project/.magnolia/apache-tomcat" set by plugin argument in mgnl.config.js
+[StartPlugin@1.0.4] 2025-10-21T09:09:47.743+02:00 info: Starting Magnolia located at: /home/carlos/Workspace/Learning/magnolia-training/headless-project/.magnolia/apache-tomcat
+[StartPlugin@1.0.4] 2025-10-21T09:09:47.743+02:00 info: Press CTRL+C to terminate the process
+[StartPlugin@1.0.4] 2025-10-21T09:09:47.743+02:00 info: Displaying log activity from: /home/carlos/Workspace/Learning/magnolia-training/headless-project/.magnolia/apache-tomcat/logs/catalina.out
+[@magnolia/cli@5.2.0] 2025-10-21T09:14:42.266+02:00 warn: Couldn't send analytics.
+[StartPlugin@1.0.4] 2025-10-21T09:14:42.390+02:00 info: Using light modules path "/home/carlos/Workspace/Learning/magnolia-training/headless-project/light-modules" set by global argument in mgnl.config.js
+[StartPlugin@1.0.4] 2025-10-21T09:14:42.390+02:00 info: Using tomcat path "/home/carlos/Workspace/Learning/magnolia-training/headless-project/.magnolia/apache-tomcat" set by plugin argument in mgnl.config.js
+[StartPlugin@1.0.4] 2025-10-21T09:14:42.390+02:00 info: Starting Magnolia located at: /home/carlos/Workspace/Learning/magnolia-training/headless-project/.magnolia/apache-tomcat
+[StartPlugin@1.0.4] 2025-10-21T09:14:42.390+02:00 info: Press CTRL+C to terminate the process
+[StartPlugin@1.0.4] 2025-10-21T09:14:42.390+02:00 info: Displaying log activity from: /home/carlos/Workspace/Learning/magnolia-training/headless-project/.magnolia/apache-tomcat/logs/catalina.out
+[@magnolia/cli@5.2.0] 2025-10-21T09:24:01.367+02:00 warn: Couldn't send analytics.
+[StartPlugin@1.0.4] 2025-10-21T09:24:01.491+02:00 info: Using light modules path "/home/carlos/Workspace/Learning/magnolia-training/headless-project/light-modules" set by global argument in mgnl.config.js
+[StartPlugin@1.0.4] 2025-10-21T09:24:01.491+02:00 info: Using tomcat path "/home/carlos/Workspace/Learning/magnolia-training/headless-project/.magnolia/apache-tomcat" set by plugin argument in mgnl.config.js
+[StartPlugin@1.0.4] 2025-10-21T09:24:01.491+02:00 info: Starting Magnolia located at: /home/carlos/Workspace/Learning/magnolia-training/headless-project/.magnolia/apache-tomcat
+[StartPlugin@1.0.4] 2025-10-21T09:24:01.491+02:00 info: Press CTRL+C to terminate the process
+[StartPlugin@1.0.4] 2025-10-21T09:24:01.491+02:00 info: Displaying log activity from: /home/carlos/Workspace/Learning/magnolia-training/headless-project/.magnolia/apache-tomcat/logs/catalina.out
+[@magnolia/cli@5.2.0] 2025-10-21T09:27:40.603+02:00 warn: Couldn't send analytics.
+[CreateContentTypePlugin@1.1.1] 2025-10-21T09:27:40.738+02:00 info: Using light module "/home/carlos/Workspace/Learning/magnolia-training/headless-project/light-modules/spa-lm" set by global argument in mgnl.config.js
+[CreateContentTypePlugin@1.1.1] 2025-10-21T09:27:40.738+02:00 info: Using default prototype directory
+[CreateContentTypePlugin@1.1.1] 2025-10-21T09:27:40.738+02:00 info: Using default prototype "_default"
+[CreateContentTypePlugin@1.1.1] 2025-10-21T09:27:40.738+02:00 info: Content-type "event" created at: /home/carlos/Workspace/Learning/magnolia-training/headless-project/light-modules/spa-lm/contentTypes/event.yaml
+[@magnolia/cli@5.2.0] 2025-10-21T09:58:20.237+02:00 warn: Couldn't send analytics.
+[CreateAppPlugin@1.1.1] 2025-10-21T09:58:20.359+02:00 info: Using light module "/home/carlos/Workspace/Learning/magnolia-training/headless-project/light-modules/spa-lm" set by global argument in mgnl.config.js
+[CreateAppPlugin@1.1.1] 2025-10-21T09:58:20.359+02:00 info: Using default prototype directory
+[CreateAppPlugin@1.1.1] 2025-10-21T09:58:20.359+02:00 info: Using default prototype "_default"
+[CreateAppPlugin@1.1.1] 2025-10-21T09:58:20.359+02:00 info: App "events" created at: /home/carlos/Workspace/Learning/magnolia-training/headless-project/light-modules/spa-lm/apps/events.yaml
+[CreateAppPlugin@1.1.1] 2025-10-21T09:58:20.359+02:00 info: Appended English translations for the events app to "/home/carlos/Workspace/Learning/magnolia-training/headless-project/light-modules/spa-lm/i18n/spa-minimal-messages_en.properties"
+[AddPlugin@5.2.0] 2025-10-21T11:02:07.758+02:00 info: Installing @magnolia/cli-create-rest-endpoint-plugin...
+[AddPlugin@5.2.0] 2025-10-21T11:02:07.758+02:00 info: Package @magnolia/cli-create-rest-endpoint-plugin is installed.
+[AddPlugin@5.2.0] 2025-10-21T11:02:07.758+02:00 info: Modifying mgnl.config.js...
+[AddPlugin@5.2.0] 2025-10-21T11:02:07.758+02:00 info: Added new plugin: "CreateRestEndpointPlugin" to mgnl.config.js.
+[AddPlugin@5.2.0] 2025-10-21T11:02:07.758+02:00 info: Run `npm run mgnl` to see the list of registered commands.
+[@magnolia/cli@5.2.0] 2025-10-21T11:02:53.230+02:00 warn: Couldn't send analytics.
+[CreateRestEndpointPlugin@2.0.1] 2025-10-21T11:02:53.370+02:00 info: Using light module "/home/carlos/Workspace/Learning/magnolia-training/headless-project/light-modules/spa-lm" set by global argument in mgnl.config.js
+[CreateRestEndpointPlugin@2.0.1] 2025-10-21T11:02:53.370+02:00 info: Using default destination "./delivery"
+[CreateRestEndpointPlugin@2.0.1] 2025-10-21T11:02:53.370+02:00 info: Using provided workspace "events"
+[CreateRestEndpointPlugin@2.0.1] 2025-10-21T11:02:53.370+02:00 info: Rest endpoint "events_v1.yaml" created at: /home/carlos/Workspace/Learning/magnolia-training/headless-project/light-modules/spa-lm/restEndpoints/delivery/events_v1.yaml
+[CreateRestEndpointPlugin@2.0.1] 2025-10-21T11:02:53.370+02:00 info: Added plugins property: "destination" to the "mgnl.config.js" file
+[@magnolia/cli@5.2.0] 2025-10-21T13:48:33.418+02:00 warn: Couldn't send analytics.
+[CreatePagePlugin@1.2.2] 2025-10-21T13:48:33.542+02:00 info: Using light module "/home/carlos/Workspace/Learning/magnolia-training/headless-project/light-modules/spa-lm" set by global argument in mgnl.config.js
+[CreatePagePlugin@1.2.2] 2025-10-21T13:48:33.542+02:00 info: Starting @magnolia/cli-react-prototypes
+[CreatePagePlugin@1.2.2] 2025-10-21T13:48:33.542+02:00 info: Using prototype "starter" set by plugin argument in mgnl.config.js
+[CreatePagePlugin@1.2.2] 2025-10-21T13:48:33.542+02:00 info: Name "Listing" will be used instead of provided "listing" for files created in spa folder
+[CreatePagePlugin@1.2.2] 2025-10-21T13:48:33.542+02:00 info: File "listing.yaml" created at: /home/carlos/Workspace/Learning/magnolia-training/headless-project/light-modules/spa-lm/dialogs/pages/listing.yaml
+[CreatePagePlugin@1.2.2] 2025-10-21T13:48:33.542+02:00 info: File "listing.yaml" created at: /home/carlos/Workspace/Learning/magnolia-training/headless-project/light-modules/spa-lm/templates/pages/listing.yaml
+[CreatePagePlugin@1.2.2] 2025-10-21T13:48:33.542+02:00 info: File "Listing.jsx" created at: /home/carlos/Workspace/Learning/magnolia-training/headless-project/spa/src/app/templates/pages/Listing.jsx
+[CreatePagePlugin@1.2.2] 2025-10-21T13:48:33.542+02:00 info: Added: import ListingPage from './app/templates/pages/Listing'
+and: "spa-lm:pages/listing": ListingPage
+to component mappings file: "/home/carlos/Workspace/Learning/magnolia-training/headless-project/spa/src/magnolia.config.js"
+[@magnolia/cli@5.2.0] 2025-10-21T14:25:21.817+02:00 warn: Couldn't send analytics.
+[CreateComponentPlugin@1.2.2] 2025-10-21T14:25:21.938+02:00 info: Using light module "/home/carlos/Workspace/Learning/magnolia-training/headless-project/light-modules/spa-lm" set by global argument in mgnl.config.js
+[CreateComponentPlugin@1.2.2] 2025-10-21T14:25:21.938+02:00 info: Starting @magnolia/cli-react-prototypes
+[CreateComponentPlugin@1.2.2] 2025-10-21T14:25:21.938+02:00 info: Using prototype "starter" set by plugin argument in mgnl.config.js
+[CreateComponentPlugin@1.2.2] 2025-10-21T14:25:21.938+02:00 info: Name "EventsList" will be used instead of provided "eventsList" for files created in spa folder
+[CreateComponentPlugin@1.2.2] 2025-10-21T14:25:21.938+02:00 info: File "eventsList.yaml" created at: /home/carlos/Workspace/Learning/magnolia-training/headless-project/light-modules/spa-lm/dialogs/components/eventsList.yaml
+[CreateComponentPlugin@1.2.2] 2025-10-21T14:25:21.938+02:00 info: File "eventsList.yaml" created at: /home/carlos/Workspace/Learning/magnolia-training/headless-project/light-modules/spa-lm/templates/components/eventsList.yaml
+[CreateComponentPlugin@1.2.2] 2025-10-21T14:25:21.938+02:00 info: File "EventsList.jsx" created at: /home/carlos/Workspace/Learning/magnolia-training/headless-project/spa/src/app/templates/components/EventsList.jsx
+[CreateComponentPlugin@1.2.2] 2025-10-21T14:25:21.938+02:00 info: Added: import EventsListComponent from './app/templates/components/EventsList'
+and: "spa-lm:components/eventsList": EventsListComponent
+to component mappings file: "/home/carlos/Workspace/Learning/magnolia-training/headless-project/spa/src/magnolia.config.js"
+[CreateComponentPlugin@1.2.2] 2025-10-21T14:25:21.938+02:00 info: Availability for spa-lm:components/eventsList added into /home/carlos/Workspace/Learning/magnolia-training/headless-project/light-modules/spa-lm/templates/pages/listing.yaml
+[@magnolia/cli@5.2.0] 2025-10-21T15:45:34.688+02:00 warn: Couldn't send analytics.
+[CreateComponentPlugin@1.2.2] 2025-10-21T15:45:34.813+02:00 info: Using light module "/home/carlos/Workspace/Learning/magnolia-training/headless-project/light-modules/spa-lm" set by global argument in mgnl.config.js
+[CreateComponentPlugin@1.2.2] 2025-10-21T15:45:34.813+02:00 info: Starting @magnolia/cli-react-prototypes
+[CreateComponentPlugin@1.2.2] 2025-10-21T15:45:34.813+02:00 info: Using prototype "starter" set by plugin argument in mgnl.config.js
+[CreateComponentPlugin@1.2.2] 2025-10-21T15:45:34.813+02:00 info: Name "AgeForm" will be used instead of provided "ageForm" for files created in spa folder
+[CreateComponentPlugin@1.2.2] 2025-10-21T15:45:34.813+02:00 info: File "ageForm.yaml" created at: /home/carlos/Workspace/Learning/magnolia-training/headless-project/light-modules/spa-lm/dialogs/components/ageForm.yaml
+[CreateComponentPlugin@1.2.2] 2025-10-21T15:45:34.813+02:00 info: File "ageForm.yaml" created at: /home/carlos/Workspace/Learning/magnolia-training/headless-project/light-modules/spa-lm/templates/components/ageForm.yaml
+[CreateComponentPlugin@1.2.2] 2025-10-21T15:45:34.813+02:00 info: File "AgeForm.jsx" created at: /home/carlos/Workspace/Learning/magnolia-training/headless-project/spa/src/app/templates/components/AgeForm.jsx
+[CreateComponentPlugin@1.2.2] 2025-10-21T15:45:34.813+02:00 info: Added: import AgeFormComponent from './app/templates/components/AgeForm'
+and: "spa-lm:components/ageForm": AgeFormComponent
+to component mappings file: "/home/carlos/Workspace/Learning/magnolia-training/headless-project/spa/src/magnolia.config.js"
+[CreateComponentPlugin@1.2.2] 2025-10-21T15:45:34.813+02:00 info: Availability for spa-lm:components/ageForm added into /home/carlos/Workspace/Learning/magnolia-training/headless-project/light-modules/spa-lm/templates/pages/listing.yaml
+[@magnolia/cli@5.2.0] 2025-10-21T15:52:15.793+02:00 warn: Couldn't send analytics.
+[StartPlugin@1.0.4] 2025-10-21T15:52:15.931+02:00 info: Using light modules path "/home/carlos/Workspace/Learning/magnolia-training/headless-project/light-modules" set by global argument in mgnl.config.js
+[StartPlugin@1.0.4] 2025-10-21T15:52:15.931+02:00 info: Using tomcat path "/home/carlos/Workspace/Learning/magnolia-training/headless-project/.magnolia/apache-tomcat" set by plugin argument in mgnl.config.js
+[StartPlugin@1.0.4] 2025-10-21T15:52:15.931+02:00 info: Starting Magnolia located at: /home/carlos/Workspace/Learning/magnolia-training/headless-project/.magnolia/apache-tomcat
+[StartPlugin@1.0.4] 2025-10-21T15:52:15.931+02:00 info: Press CTRL+C to terminate the process
+[StartPlugin@1.0.4] 2025-10-21T15:52:15.931+02:00 info: Displaying log activity from: /home/carlos/Workspace/Learning/magnolia-training/headless-project/.magnolia/apache-tomcat/logs/catalina.out
+[@magnolia/cli@5.2.0] 2025-10-21T15:56:00.991+02:00 warn: Couldn't send analytics.
+[StartPlugin@1.0.4] 2025-10-21T15:56:01.119+02:00 info: Using light modules path "/home/carlos/Workspace/Learning/magnolia-training/headless-project/light-modules" set by global argument in mgnl.config.js
+[StartPlugin@1.0.4] 2025-10-21T15:56:01.119+02:00 info: Using tomcat path "/home/carlos/Workspace/Learning/magnolia-training/headless-project/.magnolia/apache-tomcat" set by plugin argument in mgnl.config.js
+[StartPlugin@1.0.4] 2025-10-21T15:56:01.119+02:00 info: Starting Magnolia located at: /home/carlos/Workspace/Learning/magnolia-training/headless-project/.magnolia/apache-tomcat
+[StartPlugin@1.0.4] 2025-10-21T15:56:01.119+02:00 info: Press CTRL+C to terminate the process
+[StartPlugin@1.0.4] 2025-10-21T15:56:01.119+02:00 info: Displaying log activity from: /home/carlos/Workspace/Learning/magnolia-training/headless-project/.magnolia/apache-tomcat/logs/catalina.out

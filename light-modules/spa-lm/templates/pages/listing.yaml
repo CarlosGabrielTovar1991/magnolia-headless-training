@@ -1,0 +1,39 @@
+renderType: spa
+class: info.magnolia.rendering.spa.renderer.SpaRenderableDefinition
+
+title: listing
+dialog: spa-lm:pages/listing
+baseUrl: http://localhost:8181
+routeTemplate: '/{language}{{@path}}'
+
+areas:
+  special:
+    title: Special Area
+    availableComponents:
+      Text:
+        id: spa-lm:components/text
+      ageForm:
+        id: spa-lm:components/ageForm
+
+  main:
+    title: Main Area
+    availableComponents:
+      Text:
+        id: spa-lm:components/text
+      TextImage:
+        id: spa-lm:components/textImage
+      List:
+        id: spa-lm:components/list
+      eventsList:
+        id: spa-lm:components/eventsList
+
+  footer:
+    title: Footer Area
+    availableComponents:
+      Text:
+        id: spa-lm:components/text
+      List:
+        id: spa-lm:components/list
+    inheritance:
+      enabled: true
+      components: all

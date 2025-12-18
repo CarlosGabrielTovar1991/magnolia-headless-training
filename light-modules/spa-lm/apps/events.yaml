@@ -1,0 +1,34 @@
+!content-type:event
+name: events
+label: Events
+icon: icon-web-resources-app
+subApps:
+  detail:
+    form:
+      layout:
+        $type: tabbedLayout
+        tabs:
+          eventData:
+            fields:
+              - name: name
+              - name: location
+              - name: description
+              - name: date
+              - name: eventType
+              - name: ageGroups
+              - name: imageLink
+          eventContacts:
+            fields:
+              - name: contacts
+          eventAddresses:
+            fields:
+              - name: addresses
+      properties:
+        location:
+          rows: 3
+        ageGroups:
+          $type: multiValueField
+        description:
+          images: true
+        date:
+          time: true

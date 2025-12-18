@@ -1,0 +1,6 @@
+imaging:
+  class: info.magnolia.templating.imaging.VariationAwareImagingSupport
+  variations:
+    "480":
+      class: info.magnolia.templating.imaging.variation.SimpleResizeVariation
+      width: 480

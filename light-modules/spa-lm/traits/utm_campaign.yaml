@@ -1,0 +1,18 @@
+$type: requestParameterTrait
+ruleField:
+  $type: comboBoxField
+  name: value
+  label: Campaign Trait
+  datasource: &datasource
+    $type: optionListDatasource
+    options:
+      - name: summer
+        value: summer
+        label: Summer
+      - name: winter
+        value: winter
+        label: Winter
+valueField:
+  $type: comboBoxField
+  label: Test Campaign Trait
+  datasource: *datasource
